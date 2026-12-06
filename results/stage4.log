@@ -1,0 +1,8 @@
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+done: What is the difference between a virus and a bacteria?
+done: How does a bank savings account earn interest?
+done: Why should I not share my OTP with anyone?
+wrote demo/demo_transcript.md

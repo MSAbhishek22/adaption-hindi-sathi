@@ -1,0 +1,158 @@
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 23s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+groq call failed (HTTPError), retry in 10s
+{
+ "deterministic": {
+  "before": {
+   "rows": 320,
+   "avg_words_per_response": 57.1,
+   "avg_words_per_sentence": 19.3,
+   "pct_responses_with_devanagari": 0.0,
+   "pct_responses_mostly_devanagari": 0.0
+  },
+  "after": {
+   "rows": 316,
+   "avg_words_per_response": 61.3,
+   "avg_words_per_sentence": 12.0,
+   "pct_responses_with_devanagari": 100.0,
+   "pct_responses_mostly_devanagari": 92.1
+  }
+ },
+ "heldout_pairs_available": 48,
+ "heldout_judge": {
+  "n": 48,
+  "simplicity_before": 3.54,
+  "simplicity_after": 4.19,
+  "language_fit_before": 1.04,
+  "language_fit_after": 4.79,
+  "simplicity_wins_after": 28,
+  "simplicity_ties": 18
+ },
+ "heldout_faithfulness": {
+  "faithful": 40,
+  "contradiction": 2,
+  "minor_addition": 3
+ },
+ "heldout_faithfulness_notes": [
+  {
+   "idx": 9,
+   "label": "contradiction",
+   "note": "Definition altered; loses the original detail about repetition at the beginning of words and changes it to the beginning of the sentence."
+  },
+  {
+   "idx": 16,
+   "label": "contradiction",
+   "note": "Replaces lime juice with lemon juice, altering a key ingredient."
+  },
+  {
+   "idx": 31,
+   "label": "minor_addition",
+   "note": "Adds a general statement about various fillings, not present in original, but no facts lost or contradicted."
+  },
+  {
+   "idx": 39,
+   "label": "minor_addition",
+   "note": "Adds detail about connecting parts, slightly changes 'span various structures'"
+  },
+  {
+   "idx": 44,
+   "label": "minor_addition",
+   "note": "Omitted the alias 'restricted securities', otherwise facts match"
+  }
+ ],
+ "train_sample_judge": {
+  "n": 40,
+  "simplicity_before": 3.48,
+  "simplicity_after": 4.2,
+  "language_fit_before": 1.02,
+  "language_fit_after": 4.92,
+  "simplicity_wins_after": 27,
+  "simplicity_ties": 11
+ }
+}

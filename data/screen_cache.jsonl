@@ -1,0 +1,199 @@
+{"key": 0, "value": {"score": 5, "reason": "Correct and clear instructions on waking the car and starting driving"}}
+{"key": 1, "value": {"score": 5, "reason": "Correctly identifies December 25 as the least common birthday per the given context; clear and concise."}}
+{"key": 2, "value": {"score": 4, "reason": "Accurately explains limited liability and the two main types, but could be clearer and more comprehensive."}}
+{"key": 3, "value": {"score": 4, "reason": "The summary captures the core plot and condition accurately in one sentence, though it omits some minor details like the royal titles and specific deities."}}
+{"key": 4, "value": {"score": 3, "reason": "Mostly correct content but many grammatical errors and awkward phrasing reduce clarity."}}
+{"key": 5, "value": {"score": 5, "reason": "Correctly identifies Jericho as the oldest city and provides clear, concise context."}}
+{"key": 6, "value": {"score": 2, "reason": "Incorrectly says 'best pitches' instead of 'best pitchers' and omits the reason (honoring Cy Young)"}}
+{"key": 7, "value": {"score": 5, "reason": "Accurate count and clear, complete list of Tarantino's directed movies"}}
+{"key": 8, "value": {"score": 5, "reason": "Correctly identifies the category error and clearly explains why the question is invalid."}}
+{"key": 9, "value": {"score": 5, "reason": "Correct, clear, and concise answer"}}
+{"key": 10, "value": {"score": 5, "reason": "Accurate definition, clear explanation of properties and typical use as a midlayer."}}
+{"key": 11, "value": {"score": 4, "reason": "Accurate travel times and clear comparison, but omits other viable options like train or bus."}}
+{"key": 12, "value": {"score": 4, "reason": "Clear and concise answer, but the claim is subjective and may not be universally accepted"}}
+{"key": 13, "value": {"score": 5, "reason": "The answer correctly lists the key components—formal services, interventions, community services, and interpersonal support—matching the reference text, and does so clearly and concisely."}}
+{"key": 14, "value": {"score": 4, "reason": "Accurate and clear overview, but omits key details like the stored-program concept and sequential execution"}}
+{"key": 15, "value": {"score": 4, "reason": "Generally correct and clear about health benefits and daily recommendation, but lacks completeness (e.g., mental health, strength, flexibility) and could be more detailed."}}
+{"key": 16, "value": {"score": 5, "reason": "Accurate, clear, and comprehensive overview of the MGB"}}
+{"key": 17, "value": {"score": 4, "reason": "Accurate and clear overall, but contains minor phrasing and grammatical issues"}}
+{"key": 18, "value": {"score": 5, "reason": "Correct core ingredients listed and answer is clear and concise"}}
+{"key": 19, "value": {"score": 5, "reason": "Accurately explains both common meanings of 'python' with clear, concise information."}}
+{"key": 20, "value": {"score": 4, "reason": "Provides relevant, clear suggestions but lacks some specific kid-focused details and organization"}}
+{"key": 22, "value": {"score": 3, "reason": "Provides relevant examples but doesn't clearly answer the question about the single best English food, leading to ambiguity."}}
+{"key": 23, "value": {"score": 4, "reason": "Accurate explanation of formation mechanisms and EF scale, but contains minor grammatical errors and could be clearer in phrasing."}}
+{"key": 24, "value": {"score": 5, "reason": "Accurate, clear, and complete explanation of the species relationship"}}
+{"key": 25, "value": {"score": 5, "reason": "Accurate, clear, and complete explanation of automatic winding mechanical watches"}}
+{"key": 21, "value": {"score": 3, "reason": "Correctly mentions earliest human presence (8,000 BCE) and the Aztecs as the last dominant civilization, but the answer is vague and doesn't detail the ages of the major civilizations, making it incom"}}
+{"key": 27, "value": {"score": 5, "reason": "Correctly identifies reduced reliance on public utilities as the safety advantage, and is clear and concise."}}
+{"key": 26, "value": {"score": 5, "reason": "Correctly lists all tree types mentioned, clearly separates native and non-native species, and fully answers the question."}}
+{"key": 28, "value": {"score": 5, "reason": "Correct answer with clear, concise information"}}
+{"key": 30, "value": {"score": 5, "reason": "Correctly identifies sunlight as the cause, clear and complete answer"}}
+{"key": 31, "value": {"score": 4, "reason": "Provides correct core facts (30 teams, 15 per conference, 2004 expansion) but adds speculative, unverified expansion rumors and has minor grammatical errors, reducing clarity."}}
+{"key": 29, "value": {"score": 5, "reason": "Accurate chord description and clear instructions"}}
+{"key": 33, "value": {"score": 4, "reason": "Correct core content but contains spelling errors and minor phrasing issues that reduce clarity."}}
+{"key": 34, "value": {"score": 3, "reason": "Provides relevant info about naval heritage but includes inaccuracies and unnecessary details, reducing overall correctness and clarity."}}
+{"key": 35, "value": {"score": 4, "reason": "Correct mnemonic and clear, but brief; could include more explanation"}}
+{"key": 36, "value": {"score": 3, "reason": "Mostly correct about weighted lures vs light flies and line weight, but contains factual error (fly line weight is not measured in grains) and lacks detail on casting technique and equipment differenc"}}
+{"key": 37, "value": {"score": 5, "reason": "Correct answer, clear and directly addresses the question"}}
+{"key": 38, "value": {"score": 2, "reason": "The answer is vague, partially correct about early exposure benefits, but lacks nuance, evidence, and clear explanation, making it confusing."}}
+{"key": 39, "value": {"score": 5, "reason": "Provides a clear, thoughtful, and comprehensive philosophical answer that directly addresses the question."}}
+{"key": 40, "value": {"score": 5, "reason": "Accurate, clear, and sufficiently complete description"}}
+{"key": 41, "value": {"score": 5, "reason": "Correct calculation and clear explanation"}}
+{"key": 42, "value": {"score": 5, "reason": "Accurate and concise description of SAS as a statistical programming language and its origin"}}
+{"key": 43, "value": {"score": 5, "reason": "Accurate definition, clear explanation, includes relevant details about tradition and natural hat trick"}}
+{"key": 44, "value": {"score": 4, "reason": "Generally correct steps and clear, but contains grammatical errors and lacks detailed specifics."}}
+{"key": 45, "value": {"score": 3, "reason": "Partially correct: mentions streams, shards, producers, consumers, but omits other key services (e.g., Firehose, Analytics) and mislabels producers/consumers as core components, reducing completeness."}}
+{"key": 46, "value": {"score": 3, "reason": "Clear and mostly complete steps, but incorrectly states a 1st/2nd class medical is needed for a private pilot (should be 3rd class), reducing correctness."}}
+{"key": 47, "value": {"score": 3, "reason": "Correct basic idea but overly brief and missing key historical details, limiting completeness."}}
+{"key": 48, "value": {"score": 5, "reason": "Correct answer, clear and complete"}}
+{"key": 49, "value": {"score": 5, "reason": "Correctly confirms existence and provides clear, complete info from context"}}
+{"key": 50, "value": {"score": 4, "reason": "Correctly identifies that an MST minimizes the total edge weight, though phrasing is slightly awkward."}}
+{"key": 51, "value": {"score": 4, "reason": "Generally accurate and clear, but contains minor oversimplifications and slight factual imprecision (e.g., death toll estimate)."}}
+{"key": 52, "value": {"score": 1, "reason": "The definition provided for IHAC is likely incorrect; the response gives a fabricated meaning and thus is not reliable."}}
+{"key": 53, "value": {"score": 3, "reason": "Correct movies listed but misspells the name and omits other notable titles, reducing completeness and accuracy."}}
+{"key": 54, "value": {"score": 2, "reason": "The answer lists some Ethiopian commanders but omits several mentioned in the context (e.g., Ras Mengesha Atikem, Ras Alula Engida, Fitawrari Habte Giyorgis, Fitawrari Gebeyyehu), making it incomplete"}}
+{"key": 55, "value": {"score": 3, "reason": "Correct context but fails to explicitly name the US Embassy, making the answer less clear and complete."}}
+{"key": 56, "value": {"score": 4, "reason": "Provides generally correct and clear guidance, but lacks a detailed 3‑month progression and some key advice (e.g., rest days, gradual mileage increase schedule)."}}
+{"key": 57, "value": {"score": 4, "reason": "Generally correct and clear, but omits key details like refraction and internal reflection, making it slightly incomplete."}}
+{"key": 58, "value": {"score": 5, "reason": "Accurate definition, clear explanation of format and usage"}}
+{"key": 59, "value": {"score": 5, "reason": "Correctly states he directed movies before TV, with clear supporting dates."}}
+{"key": 60, "value": {"score": 4, "reason": "Generally accurate and clear about crypto risks, but contains minor oversimplifications and a slightly inaccurate claim about price drivers."}}
+{"key": 61, "value": {"score": 5, "reason": "Correctly states Harry didn't enter his name and explains Barty Crouch Jr.'s deception clearly."}}
+{"key": 62, "value": {"score": 5, "reason": "Correctly lists all three groups, the exact date, and the leader, in a clear concise sentence."}}
+{"key": 63, "value": {"score": 3, "reason": "Relevant steps are described, but wording is confusing (e.g., 'prejudged report') and the explanation lacks clarity."}}
+{"key": 64, "value": {"score": 3, "reason": "Partially correct and clear but omits key components like base fare, booking fee, and specifics of surge pricing, making it incomplete."}}
+{"key": 65, "value": {"score": 5, "reason": "Correct, clear, and comprehensive"}}
+{"key": 66, "value": {"score": 5, "reason": "Correctly identified the United States as the country and answered clearly."}}
+{"key": 67, "value": {"score": 4, "reason": "Generally accurate and informative with clear pros/cons, but contains minor grammatical errors and typos."}}
+{"key": 68, "value": {"score": 4, "reason": "Provides correct, relevant advice but has grammatical issues and could be clearer"}}
+{"key": 69, "value": {"score": 5, "reason": "Accurate, clear, and comprehensive explanation"}}
+{"key": 70, "value": {"score": 4, "reason": "The response is generally correct and clear, offering sensible advice on listening, respecting differences, and agreeing to disagree, but it lacks detailed actionable steps and could be more structure"}}
+{"key": 32, "value": {"score": 5, "reason": "Correct and clear answer"}}
+{"key": 71, "value": {"score": 4, "reason": "Accurate info, clear, but minor inaccuracies and extra commentary."}}
+{"key": 72, "value": {"score": 4, "reason": "Answer is factually correct and clear, but does not directly address the yes/no question."}}
+{"key": 73, "value": {"score": 2, "reason": "Contains errors and unclear phrasing"}}
+{"key": 74, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 75, "value": {"score": 4, "reason": "Correct and clear but could be more comprehensive."}}
+{"key": 77, "value": {"score": 4, "reason": "Correct and clear, but not fully comprehensive."}}
+{"key": 76, "value": {"score": 5, "reason": "Correct and clear"}}
+{"key": 79, "value": {"score": 3, "reason": "Partial answer, missing explicit mission statement."}}
+{"key": 78, "value": {"score": 1, "reason": "Incorrect date, confusing phrasing"}}
+{"key": 81, "value": {"score": 4, "reason": "Clear and correct, but could add more detail."}}
+{"key": 80, "value": {"score": 4, "reason": "Mostly correct and clear, but contains a small inaccuracy in the C minor example."}}
+{"key": 83, "value": {"score": 3, "reason": "Partial accuracy, some errors"}}
+{"key": 82, "value": {"score": 2, "reason": "Timeline is inaccurate and the answer is somewhat confusing."}}
+{"key": 85, "value": {"score": 4, "reason": "Correct and clear, but a bit verbose."}}
+{"key": 86, "value": {"score": 5, "reason": "Accurate, clear, and complete answer."}}
+{"key": 87, "value": {"score": 3, "reason": "Answer is generally correct but contains some inaccuracies and lacks depth."}}
+{"key": 88, "value": {"score": 5, "reason": "Correct and clear"}}
+{"key": 84, "value": {"score": 2, "reason": "Partially correct list but includes many inaccuracies and extraneous 2000s bands."}}
+{"key": 89, "value": {"score": 2, "reason": "Mislabels Crohn's as IBS, a factual error."}}
+{"key": 90, "value": {"score": 4, "reason": "Clear and correct, but could include more details."}}
+{"key": 91, "value": {"score": 4, "reason": "Clear and mostly correct advice, though a bit verbose and over‑emphasizes avoiding Sundays."}}
+{"key": 92, "value": {"score": 4, "reason": "Clear and mostly correct, but repeats points and has minor inaccuracies."}}
+{"key": 93, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 95, "value": {"score": 1, "reason": "Incomplete and inaccurate; ignores microphone type advice."}}
+{"key": 96, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 97, "value": {"score": 3, "reason": "Moderately correct but contains inaccuracies and minor errors"}}
+{"key": 98, "value": {"score": 4, "reason": "Correct and clear location description, but slightly verbose and repeats context."}}
+{"key": 99, "value": {"score": 3, "reason": "Briefly correct but lacks depth and nuance"}}
+{"key": 94, "value": {"score": 4, "reason": "Correct location, but includes unnecessary extra details."}}
+{"key": 101, "value": {"score": 4, "reason": "Correct, clear, but brief."}}
+{"key": 100, "value": {"score": 5, "reason": "Accurate and clear"}}
+{"key": 102, "value": {"score": 4, "reason": "Clear, correct, but verbose."}}
+{"key": 104, "value": {"score": 1, "reason": "Does not answer the request"}}
+{"key": 105, "value": {"score": 1, "reason": "Incorrect and unclear"}}
+{"key": 106, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 107, "value": {"score": 3, "reason": "unparseable judge output, kept"}}
+{"key": 108, "value": {"score": 4, "reason": "Mostly correct and clear, but brief and could include more detail."}}
+{"key": 103, "value": {"score": 2, "reason": "Incomplete, missing expansion of MBB"}}
+{"key": 110, "value": {"score": 1, "reason": "Wrong content"}}
+{"key": 111, "value": {"score": 2, "reason": "Incomplete answer"}}
+{"key": 112, "value": {"score": 3, "reason": "Partial correctness, missing key safety steps."}}
+{"key": 113, "value": {"score": 1, "reason": "Wrong definition, confusing"}}
+{"key": 114, "value": {"score": 4, "reason": "Clear and correct, but somewhat incomplete."}}
+{"key": 109, "value": {"score": 2, "reason": "Incomplete and somewhat confusing; only describes mechanical watches, omits quartz details and contains unclear phrasing."}}
+{"key": 116, "value": {"score": 1, "reason": "Incorrect and confusing"}}
+{"key": 115, "value": {"score": 3, "reason": "Somewhat correct but unclear and repetitive"}}
+{"key": 117, "value": {"score": 3, "reason": "Partial answer, missing details"}}
+{"key": 118, "value": {"score": 3, "reason": "Reasonable answer but verbose and somewhat confusing"}}
+{"key": 119, "value": {"score": 5, "reason": "Accurate, clear, and concise description of typical Persian cat traits."}}
+{"key": 120, "value": {"score": 4, "reason": "Clear and correct, but could include more detail."}}
+{"key": 121, "value": {"score": 5, "reason": "Correct and clear"}}
+{"key": 122, "value": {"score": 4, "reason": "Correct and clear, but slightly verbose."}}
+{"key": 124, "value": {"score": 4, "reason": "Clear, correct, but generic"}}
+{"key": 123, "value": {"score": 2, "reason": "Incomplete answer"}}
+{"key": 125, "value": {"score": 5, "reason": "Correct, clear, concise."}}
+{"key": 126, "value": {"score": 3, "reason": "Mostly correct but unclear phrasing and incomplete explanation."}}
+{"key": 127, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 129, "value": {"score": 5, "reason": "Correct and clear."}}
+{"key": 128, "value": {"score": 5, "reason": "Correct, clear, concise definition"}}
+{"key": 131, "value": {"score": 4, "reason": "Correct but incomplete description."}}
+{"key": 132, "value": {"score": 5, "reason": "Accurate, clear, and comprehensive answer."}}
+{"key": 133, "value": {"score": 5, "reason": "Correct and clear."}}
+{"key": 134, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 130, "value": {"score": 5, "reason": "Accurate and concise."}}
+{"key": 135, "value": {"score": 3, "reason": "Partially correct, some errors"}}
+{"key": 136, "value": {"score": 4, "reason": "Correct, clear, but not exhaustive."}}
+{"key": 137, "value": {"score": 3, "reason": "Briefly correct but incomplete"}}
+{"key": 138, "value": {"score": 2, "reason": "Wrong size, but clear."}}
+{"key": 139, "value": {"score": 1, "reason": "Incorrect facts and confusing reasoning"}}
+{"key": 140, "value": {"score": 4, "reason": "Brief but correct."}}
+{"key": 141, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 142, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 144, "value": {"score": 2, "reason": "Incorrect explanation"}}
+{"key": 143, "value": {"score": 4, "reason": "Accurate and clear, but could be more precise."}}
+{"key": 145, "value": {"score": 5, "reason": "Correct, clear, concise"}}
+{"key": 147, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 146, "value": {"score": 4, "reason": "Answer correctly identifies 1972 as the enlistment year and 1991 as the decommissioning of the K-304, matching the text. The response is concise and clear, though it could clarify that the decommissio"}}
+{"key": 149, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 150, "value": {"score": 3, "reason": "Partially correct, some irrelevant info, moderate clarity"}}
+{"key": 151, "value": {"score": 5, "reason": "Correct and clear answer"}}
+{"key": 152, "value": {"score": 4, "reason": "Clear, balanced answer with valid points, but could include more nuance and detail."}}
+{"key": 148, "value": {"score": 5, "reason": "Correct and clear"}}
+{"key": 153, "value": {"score": 5, "reason": "Correct, clear, and complete"}}
+{"key": 154, "value": {"score": 5, "reason": "Accurate and clear"}}
+{"key": 155, "value": {"score": 5, "reason": "Correct, clear, concise"}}
+{"key": 157, "value": {"score": 4, "reason": "Accurate and clear, but slightly verbose."}}
+{"key": 158, "value": {"score": 5, "reason": "Accurate answer, clear explanation, and concise."}}
+{"key": 156, "value": {"score": 5, "reason": "Accurate and concise"}}
+{"key": 160, "value": {"score": 4, "reason": "Clear and relevant, but could be more concise."}}
+{"key": 161, "value": {"score": 4, "reason": "Clear and mostly accurate description, but could include more context or verification."}}
+{"key": 162, "value": {"score": 3, "reason": "Partial correctness, basic explanation"}}
+{"key": 163, "value": {"score": 5, "reason": "Accurate, concise, clear"}}
+{"key": 159, "value": {"score": 5, "reason": "Correct, clear, concise."}}
+{"key": 164, "value": {"score": 3, "reason": "Basic but incomplete"}}
+{"key": 166, "value": {"score": 4, "reason": "Correct definition but contains a typo ('%age') that slightly reduces clarity."}}
+{"key": 165, "value": {"score": 2, "reason": "Incomplete answer – omitted district/state, misspelled Changlun, and only gave distances."}}
+{"key": 168, "value": {"score": 3, "reason": "Mostly clear but contains factual errors about ECS equivalence and lock‑in."}}
+{"key": 169, "value": {"score": 4, "reason": "Clear and correct, but could be more comprehensive."}}
+{"key": 170, "value": {"score": 4, "reason": "Clear and mostly complete, but missing some common items like cooking gear, water, and navigation tools."}}
+{"key": 171, "value": {"score": 2, "reason": "Inaccurate details"}}
+{"key": 172, "value": {"score": 5, "reason": "Clear, correct, concise"}}
+{"key": 173, "value": {"score": 3, "reason": "Answer is somewhat correct but incomplete and lacks detail."}}
+{"key": 167, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 175, "value": {"score": 3, "reason": "Partial answer, missing achievements"}}
+{"key": 176, "value": {"score": 5, "reason": "Accurate, clear, complete"}}
+{"key": 177, "value": {"score": 5, "reason": "Correct, clear."}}
+{"key": 178, "value": {"score": 2, "reason": "Incomplete answer; does not give the total number of languages spoken."}}
+{"key": 179, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 174, "value": {"score": 5, "reason": "Accurate, concise, and directly answers the question."}}
+{"key": 180, "value": {"score": 1, "reason": "Response is irrelevant and confusing"}}
+{"key": 181, "value": {"score": 3, "reason": "Some inaccuracies and omissions."}}
+{"key": 182, "value": {"score": 3, "reason": "unparseable judge output, kept"}}
+{"key": 183, "value": {"score": 3, "reason": "Some correct advice but incomplete and lacks depth"}}
+{"key": 184, "value": {"score": 5, "reason": "Correct, clear, concise."}}
+{"key": 185, "value": {"score": 5, "reason": "Correct, clear, and complete answer."}}
+{"key": 187, "value": {"score": 3, "reason": "Mostly correct but contains errors and unclear phrasing."}}
+{"key": 186, "value": {"score": 3, "reason": "Brief but incomplete"}}
+{"key": 188, "value": {"score": 3, "reason": "Subjective, unclear"}}
+{"key": 190, "value": {"score": 1, "reason": "Wrong location, inaccurate"}}
+{"key": 191, "value": {"score": 4, "reason": "Mostly correct and clear, minor inaccuracies."}}
+{"key": 192, "value": {"score": 3, "reason": "Repetitive, incomplete"}}
+{"key": 193, "value": {"score": 3, "reason": "Mostly correct but contains an inaccurate claim and lacks depth."}}
+{"key": 189, "value": {"score": 4, "reason": "Mostly correct and clear, but the phrase \"number of notes\" is slightly inaccurate."}}
+{"key": 195, "value": {"score": 4, "reason": "General but not exhaustive"}}
+{"key": 196, "value": {"score": 4, "reason": "Clear and mostly correct, but includes subjective statements."}}
+{"key": 197, "value": {"score": 3, "reason": "Mostly correct but missing key details about misused funds, liquidity crisis, and bankruptcy."}}
+{"key": 198, "value": {"score": 5, "reason": "Correct, clear, complete"}}
+{"key": 194, "value": {"score": 3, "reason": "Subjective but clear"}}
