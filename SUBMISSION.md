@@ -35,15 +35,33 @@ improved data, on three everyday questions).
 
 ## How Adaption was used
 
-> **To be completed at filing (see `FILING_STEPS.md`, Step 1).** The
-> dataset files in this pack are in Adaption's chat format
-> (`messages`: user/assistant). At filing, `data/seed_train.jsonl` is
-> uploaded to the participant's Adaption account (active since 18 Nov,
-> free credits) and run through **Adaptive Data**; the export is saved as
-> `data/adaption_export.jsonl` and the Adaption dataset name/ID is added
-> here. The improvement method, screening and evaluation in this pack are
-> the participant's own documented pipeline; no result in this pack is
-> claimed to come from Adaption until that export exists.
+Both datasets were run through **Adaption's Adaptive Data**
+(Improve Data Quality, default settings) on the participant's account on
+6 Dec 2026:
+
+- **"HindiSathi seed"** — `data/seed_train.jsonl` (320 rows).
+  Adaption dataset ID `8108637c-abb0-4539-b390-25ce079bef21`
+  (https://adaptionlabs.ai/app/dataset/8108637c-abb0-4539-b390-25ce079bef21)
+  — this is the Adapted version; the Uploaded (original) version carries
+  ID `e72b41da-02ea-4185-aee8-bdef57426378`, the ID in Adaption's
+  completion mail of 6 Dec 2026. Both IDs are the same dataset's two
+  versions (verified in the account on 6 Dec 2026).
+  Adaption's own quality score: **6.0 → 7.3** (grade C → B). Cost: 4 credits.
+  Export saved as `data/adaption_export_seed.jsonl`.
+- **"HindiSathi improved"** — `data/improved_train.jsonl` (290 rows).
+  Adaption dataset ID `0e0294b2-710e-4eb2-a1f9-4966137e3e2f`
+  (https://adaptionlabs.ai/app/dataset/0e0294b2-710e-4eb2-a1f9-4966137e3e2f)
+  — Adapted version; the Uploaded version carries ID
+  `17692493-057e-4b08-a341-993c2251fa5e` (Adaption's completion mail,
+  6 Dec 2026). Same dataset, two versions, verified 6 Dec 2026.
+  Adaption's own quality score: **6.0 → 7.4** (grade C → B). Cost: 3 credits.
+  Export saved as `data/adaption_export_improved.jsonl`.
+
+The improvement method, screening and evaluation in this pack are the
+participant's own documented pipeline (scripts in `scripts/`); the
+Adaption runs above are the platform pass required by the challenge,
+with Adaption's own before/after quality scores reported separately
+from the pack's held-out evaluation.
 
 ## Limitations (short version)
 
